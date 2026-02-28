@@ -1,0 +1,218 @@
+
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    
+}
+
+/* NAVBAR */
+header {
+    background-color: #c0392b;
+    padding: 15px 0;
+    position: fixed;
+    top: 0px;
+    width: 100%
+}
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h1 {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.recettes
+{
+
+}
+.container
+{
+    margin-left: 64px;
+    margin-right: 64px;
+}
+.container h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #c0392b;
+}
+
+.container h3 {
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #333;
+    border-left: 5px solid #c0392b;
+    padding-left: 10px;
+}
+
+/* PARAGRAPHES */
+.container p {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* LISTES */
+.container ul,
+.container ol {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.container ul li,
+.container ol li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #444;
+}
+
+/* IMAGES SECTION */
+.container img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* EFFET HOVER IMAGE */
+.container img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+/* SECTION ESPACEMENT */
+.container {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SECTION CONFIANCE */
+.container ul li::marker {
+    color: #c0392b;
+}
+
+/* RESPONSIVE AMELIORÉ */
+@media (max-width: 768px) {
+
+    .container h2 {
+        font-size: 26px;
+    }
+
+    .container h3 {
+        font-size: 20px;
+    }
+
+    .container p {
+        font-size: 15px;
+    }
+
+    .container img {
+        max-height: 250px;
+    }
+
+    .container ul,
+    .container ol {
+        padding: 15px;
+    }
+}
+
+/* PETITS ECRANS */
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .container h2 {
+        font-size: 22px;
+    }
+
+    .container h3 {
+        font-size: 18px;
+    }
+
+    .container p {
+        font-size: 14px;
+    }
+}
+footer
+{
+    background-color: #c0392b;
+    padding: 15px 0;
+    text-align: center;
+}
+.fooddk
+{
+    width:100%;
+    border-radius:8px; 
+    margin-top:20px;
+}
+
+.interieur
+{
+    width:100%;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.order
+{
+    margin-left:20px; 
+    margin-bottom:20px;
+}
+.cuisine
+{
+    width:100%; 
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.ulpourquoi
+{
+    margin-left:20px;
+}
